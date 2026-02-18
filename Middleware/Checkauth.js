@@ -10,7 +10,7 @@ const Check = (req, res, next) => {
     }
 
     // 2️⃣ Verify token
-    const decoded = jwt.verify(token, process.env.Secretcode);
+    const decoded = jwt.verify(token, process.env.jwt_secret);
 
     // 3️⃣ Attach user ID to request
     req.id = decoded.id;
