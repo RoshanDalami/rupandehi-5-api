@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  app:
+    build: .
+    container_name: survey-backend-api
+    ports:
+      - "8016:8016"
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
